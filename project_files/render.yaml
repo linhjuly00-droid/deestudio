@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: dee-studio-pos-complete
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    region: frankfurt
+    autoDeploy: true
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
